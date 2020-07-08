@@ -10,5 +10,12 @@ for the above errors while attempting to render JSP file, maven dependency shoul
 see link for reference,[link](https://www.andygibson.net/blog/quickbyte/jstl-missing-from-maven-repositories/)
 
 
-# If spring actuator endpints are not working we need to add like below /actuator/metrics in recent update as of 08/07/2020 it is working
-* for ex: http://localhost:8090/actuator/metrics
+# If spring actuator endpints are not working 
+1. we need to add /actuator/metrics in recent update as of 08/07/2020 it is working
+2. also add below line in properties file. 
+
+management.endpoints.web.exposure.include=env,health,metrics
+
+for ex:
+* http://localhost:8090/actuator/metrics
+* http://localhost:8090/actuator/health
