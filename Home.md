@@ -19,3 +19,14 @@ management.endpoints.web.exposure.include=env,health,metrics
 for ex:
 * http://localhost:8090/actuator/metrics
 * http://localhost:8090/actuator/health
+
+# The method addResourceHandlers(ResourceHandlerRegistry) of type Configclass must override a superclass method
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'resourceHandlerMapping' defined in class path resource 
+
+The error occurs for maven imported project into eclipse, so add below in pom.xml
+<properties>
+   ...
+   <maven.compiler.source>1.8</maven.compiler.source>
+   <maven.compiler.target>1.8</maven.compiler.target>
+</properties>
+	
