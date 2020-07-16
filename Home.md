@@ -16,6 +16,7 @@ see link for reference,[link](https://www.andygibson.net/blog/quickbyte/jstl-mis
 
 management.endpoints.web.exposure.include=env,health,metrics
 
+
 for ex:
 * http://localhost:8090/actuator/metrics
 * http://localhost:8090/actuator/health
@@ -29,4 +30,13 @@ The error occurs for maven imported project into eclipse, so add below in pom.xm
    <maven.compiler.source>1.8</maven.compiler.source>
    <maven.compiler.target>1.8</maven.compiler.target>
 </properties>
+
+# Pointcut is not well-formed: expecting 'name pattern' at character position 38
+execution(*com.appdev.ws.appdev.*.*.*(..))
+
+pay attention to "... (* com.appdev..."
+
+* and a space should be used.
+
+
 	
